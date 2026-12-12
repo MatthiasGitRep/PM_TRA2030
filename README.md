@@ -1,4 +1,4 @@
-# TRA 2030 Projektcockpit – öffentliche App, private lokale Daten (v1.1)
+# TRA 2030 Projektcockpit – öffentliche App, private lokale Daten (v1.2)
 
 **Nur dieses ZIP darf in GitHub veröffentlicht werden.** Die separate Initialdaten-JSON oder persönliche Sicherungen niemals in ein öffentliches Repository hochladen. Das Paket enthält lediglich Programmcode, Gestaltung, generische TRA-2030-Beschriftungen und einen leeren Datensatz. GitHub Pages ist öffentlich. Keine Zugriffsbeschränkung durch einen geheimen Link.
 
@@ -16,3 +16,11 @@
 
 ## Sicherheit
 Keine Projektdaten in GitHub hochladen. Das Programm verarbeitet die JSON im Browser. Keine Daten-API, keine Telemetrie, keine automatische Übertragung. Die lokale Browserablage und JSON sind nicht verschlüsselt durch die App. Daten können bei Löschen des Browserprofils verloren gehen. Zugriff auf GitHub-Konto mit MFA absichern. Änderungen am veröffentlichten Programmcode könnten Zugriff auf lokal geladene Daten ermöglichen; nur vertrauenswürdige Code-Updates veröffentlichen. Dienstliche IT-Freigaben beachten. Nicht in privatem oder gemeinsam genutztem Browserprofil für produktive Nutzung ohne Test.
+
+## Update von 1.1 auf 1.2
+1. Im bisherigen Cockpit vollständigen JSON-Datensatz sichern und Datei prüfen.
+2. Entpackte Dateien dieses Pakets im bestehenden Repository (main, root) hochladen und committen. Keine Projektdaten.
+3. GitHub Actions/Pages auf erfolgreichen Build prüfen. Alle Fenster/Tabs und die installierte App schließen, anschließend online erneut öffnen. Version 1.2 oben prüfen. Bei weiterhin 1.1 nochmals alle Clients schließen; nicht Browserdaten oder die App löschen. Die alte Version hat noch keinen Update-Hinweis. Ab 1.2 wird ein wartender Service Worker angezeigt; erst sichern, dann Update bestätigen.
+4. Speichername und Schema 1 unverändert; vorhandene Datensätze bleiben kompatibel. Optionales Feld personal enthält Aufgaben und lokale Historie. Vollständige Sicherung enthält personal, offizieller ChatGPT-JSON-Export nicht. Keine persönlichen Aufgaben in den Master übernehmen. Bei leerem Start die zuvor gesicherte JSON laden.
+5. Persönliche To-dos am Dashboard und in Meine Planung: anlegen, bearbeiten, abhaken, wichtig markieren, Priorität, Fälligkeit, Wiedervorlage, archivieren/reaktivieren. Heute, Kalenderwoche bis Sonntag, 7/14/30 Tage einschließlich heute; überfällige offene Ziele eingeschlossen; offizielle Aufgaben getrennt. Keine Push-Meldungen.
+6. Nach Update Speicherung, Export/Import, Offline-Start und Aktualisierung prüfen.
